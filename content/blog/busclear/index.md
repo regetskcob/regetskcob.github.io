@@ -115,8 +115,8 @@ Wer keine Anlage zur Hand hat, kann alles im Demo-Modus mit einem erfundenen Mus
 - **Home Assistant:** als Add-on, kostenlos, installiert in zwei Minuten über ein eigenes [Add-on-Repository][4]
 - **Linux:** als Download, ebenfalls kostenlos
 - **Busclear Box:** Image und Anleitung für den eigenen Raspberry Pi auf der [Website][5]
-- **iPhone, iPad und Mac:** als offene Beta über TestFlight
-- **Android:** als offene Beta über Google Play
+- **iPhone, iPad und Mac:** als offene Beta über [TestFlight][8]
+- **Android:** als offene Beta über Google Play, erst der [Google-Gruppe][9] beitreten, dann [am Test teilnehmen][10]
 - **Windows:** kommt als Download
 
 Die Apps für iPhone, iPad, Mac und Android laufen gerade als [offene Beta][6] mit allen Funktionen. Danach folgen sie in den Stores. Für die Apps wird es dann drei Stufen geben: Free für den Blick auf die eigene Anlage, Plus mit Langzeitverlauf, Diagrammen und Wächtern und Pro mit den Werkzeugen für Inbetriebnahme und Diagnose. Wer jetzt in der Beta mitmacht, bekommt zum Start 90 Tage Pro geschenkt. Add-on, Linux und Box bleiben kostenlos.
@@ -132,3 +132,6 @@ Was als Nächstes kommt, steht im [Fahrplan][7], die Reihenfolge bestimmen eure 
 [5]: https://busclear.de/box/
 [6]: https://busclear.de/beta/
 [7]: https://busclear.de/changelog/
+[8]: https://testflight.apple.com/join/fsM3ufJK
+[9]: https://groups.google.com/g/knx-monitor-beta
+[10]: https://play.google.com/apps/testing/de.kalkar_it.knxmonitor
