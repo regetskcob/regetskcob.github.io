@@ -4,7 +4,12 @@ date: "2026-10-21T18:10:00+02:00"
 summary: "In einer Woche sind über 180 Commits Dokumentation und Automationen für unser Smart Home entstanden. Wie ich Claude Code an Home Assistant angebunden habe, welche Regeln es dabei gibt und was beim gemeinsamen Durchsehen des Hauses alles aufgefallen ist."
 # Entwurf: offen sind die markierten Stellen […]. Keine Webhook-URL, IPs, Netzplan
 # oder Sicherheitsdetails übernehmen.
-draft: true
+# Vorschau in der Blog-Liste, noch keine eigene Seite. Zum Veröffentlichen
+# diesen Block und den Namen unter "soon" in content/blog/_index.md entfernen.
+build:
+  render: never
+  list: never
+soon: Januar
 cover: ./cover.jpg
 coverAI: true
 coverAlt: "KI-generierte Grafik: Links ein dunkles Terminalfenster mit Zeilen und einem rostroten Prompt, rechts der Umriss eines Hauses mit kleinen Geräten, dazwischen eine gepunktete Verbindung"

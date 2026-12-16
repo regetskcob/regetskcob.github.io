@@ -6,6 +6,8 @@ aliases: ["/posts/"]
 # page): the folder names under content/blog/, see layouts/partials/soon-pages.html.
 soon:
   - waidwerk
+  - der-bienenhirte
+  - claude-als-hauswart
 # Every post shows its tags and reading time in the header card.
 cascade:
   showTags: true

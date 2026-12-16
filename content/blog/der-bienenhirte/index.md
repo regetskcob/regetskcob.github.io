@@ -11,7 +11,12 @@ verlag: "dpunkt.verlag"
 disclosure:
   type: provided
   by: "vom dpunkt Verlag"
-draft: true
+# Vorschau in der Blog-Liste, noch keine eigene Seite. Zum Veröffentlichen
+# diesen Block und den Namen unter "soon" in content/blog/_index.md entfernen.
+build:
+  render: never
+  list: never
+soon: Januar
 ---
 
 Wer ein Team führt, das sich selbst organisieren soll, merkt schnell, wie sehr die eigenen Reflexe dagegen arbeiten. Man will helfen, nachfragen, entscheiden, und genau damit nimmt man dem Team die Luft, die es braucht. **[Ergänzen: ein Moment aus dem eigenen Alltag, in dem das so war, zwei, drei Sätze.]**
