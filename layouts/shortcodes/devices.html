@@ -1,0 +1,12 @@
+{{- /*
+  Several device frames (Horizont's hz-device) side by side, for app screens
+  that belong together. On a narrow screen they wrap below each other.
+  Used in a post as
+    {{< devices >}}
+    {{< hz-device src="one.jpg" device="iphone" width="260" alt="…" >}}
+    {{< hz-device src="two.jpg" device="android" width="260" alt="…" >}}
+    {{< /devices >}}
+*/ -}}
+<div class="device-row">
+{{- .Inner -}}
+</div>
