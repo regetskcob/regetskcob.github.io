@@ -1331,6 +1331,92 @@ figure a[data-lightbox] {
   }
 }
 
+/* --- Two portraits around two landscapes (shortcode "mosaic") ---
+   Wide: portrait | landscape over landscape | portrait. The middle column is
+   0.89 of the outer ones, so two stacked 4:3 landscapes are as tall as a 3:4
+   portrait; the portraits fill their cell and lose only the gap. Narrow: one
+   row to swipe through, every image the same height. */
+
+.image-mosaic {
+  display: grid;
+  grid-template-columns: 1fr .89fr 1fr;
+  gap: .75rem;
+  margin: 1.5rem 0;
+}
+
+.image-mosaic > p:empty {
+  display: none;
+}
+
+.image-mosaic > figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.image-mosaic > figure:nth-of-type(1) { grid-column: 1; grid-row: 1 / span 2; }
+.image-mosaic > figure:nth-of-type(2) { grid-column: 2; grid-row: 1; }
+.image-mosaic > figure:nth-of-type(3) { grid-column: 2; grid-row: 2; }
+.image-mosaic > figure:nth-of-type(4) { grid-column: 3; grid-row: 1 / span 2; }
+
+.image-mosaic > figure:nth-of-type(1),
+.image-mosaic > figure:nth-of-type(4) {
+  position: relative;
+}
+
+.image-mosaic > figure:nth-of-type(1) :is(a, .img-container),
+.image-mosaic > figure:nth-of-type(4) :is(a, .img-container) {
+  position: absolute;
+  inset: 0;
+  max-height: none;
+  aspect-ratio: auto;
+}
+
+.image-mosaic img {
+  width: 100%;
+  border-radius: var(--r-6);
+}
+
+.image-mosaic > figure:nth-of-type(1) img,
+.image-mosaic > figure:nth-of-type(4) img {
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .image-mosaic {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .image-mosaic::-webkit-scrollbar {
+    display: none;
+  }
+
+  .image-mosaic > figure {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+  }
+
+  .image-mosaic > figure:nth-of-type(n) {
+    position: static;
+  }
+
+  .image-mosaic > figure :is(a, .img-container) {
+    position: static !important;
+    height: 60vw;
+    max-height: none;
+    aspect-ratio: auto;
+  }
+
+  .image-mosaic > figure img {
+    width: auto !important;
+    height: 60vw !important;
+    max-width: none;
+  }
+}
+
 /* --- Device frames side by side (shortcode "devices") ---
    App screens in Horizont's device frames (hz-device) next to each other,
    bottom-aligned so a phone and a tablet stand on one line. The frames keep
