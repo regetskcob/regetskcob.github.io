@@ -1,15 +1,7 @@
 ---
 title: "⚡️ | Abschied von den Logikblättern im Gira X1"
-date: "2026-10-21T18:30:00+02:00"
+date: "2026-12-16T09:00:00+01:00"
 summary: "Neun Logikblätter liefen jahrelang auf unserem Gira X1. Beim Umzug nach Home Assistant habe ich sie Blatt für Blatt ausgelesen und dabei Fehler gefunden, die niemandem aufgefallen waren: ein Regenzähler ohne Ende, ein Schalter ohne Wirkung und eine Abfrage an eine Fritz!Box, die es nicht mehr gibt."
-# Entwurf: offen ist die markierte Stelle […]. Im Logikblatt stehen Gruppenadressen,
-# vor dem Veröffentlichen prüfen, ob sie so öffentlich sein dürfen.
-# Vorschau in der Blog-Liste, noch keine eigene Seite. Zum Veröffentlichen diesen
-# Block und den Namen unter "soon" in content/blog/_index.md entfernen.
-build:
-  render: never
-  list: never
-soon: Dezember
 cover: ./cover.jpg
 coverAI: true
 coverAlt: "KI-generierte Grafik: Links ein Logikblatt mit grauen Bausteinen und Verbindungslinien, einer davon rostrot markiert, rechts eine schlanke Liste von Automationen, dazwischen ein gepunkteter Pfeil"
@@ -30,7 +22,7 @@ Home Assistant war bei uns lange nur ein Versuch nebenher. Inzwischen ist es die
 
 Eine GPA-Projektdatei ist im Kern ein ZIP-Archiv mit XML. Darin stehen alle Bausteine, Parameter, Verbindungen und Gruppenadressen. Zusammen mit Claude habe ich daraus jedes Blatt automatisch ausgelesen, als Diagramm im Stil der GPA nachgezeichnet und mit dem ETS-Export und der Home-Assistant-Konfiguration abgeglichen.
 
-![Nachgezeichnetes Logikblatt „Garage“ aus dem Gira X1: Torimpuls und Außenhelligkeit laufen über Filter, Vergleicher und Und-Gatter in ein Treppenhauslicht, das Garagenlicht und Außenleuchte an der Haustür schaltet](./logikblatt-garage.svg)
+[![Nachgezeichnetes Logikblatt „Garage“ aus dem Gira X1: Torimpuls und Außenhelligkeit laufen über Filter, Vergleicher und Und-Gatter in ein Treppenhauslicht, das Garagenlicht und Außenleuchte an der Haustür schaltet](./logikblatt-garage.svg)](./logikblatt-garage.svg)
 
 Die neun Blätter:
 
@@ -84,6 +76,14 @@ Noch ein Tipp, falls ihr selbst mit GPA-Projekten arbeitet: In der Projektdatei 
 
 ## Fazit
 
-[…eigenes Fazit: Was hat der Umzug gebracht, fehlt dir etwas am X1?]
+Zwei Monate nach dem Umzug fällt mir vor allem auf, dass mir nichts auffällt. Die Logiken laufen heute zuverlässiger als auf dem X1 und sind deutlich tiefer in die Sensoren im Haus eingebunden, weil der X1 immer ein geschlossenes System geblieben ist. Wir vermissen ihn nicht.
+
+Ein paar Zahlen aus Home Assistant seit dem 16. Oktober:
+
+- Das Garagentor ging rund 330 Mal auf, das Garagenlicht ist rund 720 Mal angegangen. Seit es der Kamera folgt, bleibt es an, solange in der Garage noch jemand herumgeistert.
+- Beim Regen ist endlich Ruhe eingekehrt. Auf dem X1 lief der Zähler nach dem ersten Schauer einfach weiter, das Haus lebte gefühlt im Dauerregen. Seit dem Umzug kam die Meldung „anhaltender Regen“ 179 Mal, meist für gut eine Stunde, und jedes Mal war sie danach auch wieder weg.
+- Die Anwesenheit funktioniert wieder. Auf dem X1 fragte das Blatt eine Fritz!Box, die längst ausgezogen war. Home Assistant hat seit dem Umzug rund 240 Mal erkannt, dass einer von uns nach Hause kommt, und wenn wir beide weg sind, schaltet das Haus selbst alles aus, allein in den letzten drei Wochen 18 Mal.
+
+Der X1 selbst ist damit fast nur noch Schnittstelle und Zeitserver. Er bringt Home Assistant und die ETS auf den Bus, gibt die Uhrzeit vor und spricht ab und zu mit dem G1 an der Haustür. Für ein Gerät, das jahrelang die ganze Logik im Haus getragen hat, ist das ein ziemlich entspannter Job.
 
 ## Fortsetzung folgt…
