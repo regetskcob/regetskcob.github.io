@@ -1,16 +1,7 @@
 ---
 title: "⚡️ | Abschied von den Logikblättern im Gira X1"
-date: "2026-10-21T18:30:00+02:00"
+date: "2026-12-16T09:00:00+01:00"
 summary: "Neun Logikblätter liefen jahrelang auf unserem Gira X1. Beim Umzug nach Home Assistant habe ich sie Blatt für Blatt ausgelesen und dabei Fehler gefunden, die niemandem aufgefallen waren: ein Regenzähler ohne Ende, ein Schalter ohne Wirkung und eine Abfrage an eine Fritz!Box, die es nicht mehr gibt."
-# Text fertig, angekündigt für Dezember. Die Gruppenadressen im Logikblatt sind
-# ausgedacht (Hauptgruppe 7, in der Anlage frei). Beim Veröffentlichen das Datum setzen
-# und prüfen, ob das Blatt in der Textspalte lesbar bleibt.
-# Vorschau in der Blog-Liste, noch keine eigene Seite. Zum Veröffentlichen diesen
-# Block und den Namen unter "soon" in content/blog/_index.md entfernen.
-build:
-  render: never
-  list: never
-soon: Dezember
 cover: ./cover.jpg
 coverAI: true
 coverAlt: "KI-generierte Grafik: Links ein Logikblatt mit grauen Bausteinen und Verbindungslinien, einer davon rostrot markiert, rechts eine schlanke Liste von Automationen, dazwischen ein gepunkteter Pfeil"
@@ -31,7 +22,7 @@ Home Assistant war bei uns lange nur ein Versuch nebenher. Inzwischen ist es die
 
 Eine GPA-Projektdatei ist im Kern ein ZIP-Archiv mit XML. Darin stehen alle Bausteine, Parameter, Verbindungen und Gruppenadressen. Zusammen mit Claude habe ich daraus jedes Blatt automatisch ausgelesen, als Diagramm im Stil der GPA nachgezeichnet und mit dem ETS-Export und der Home-Assistant-Konfiguration abgeglichen.
 
-![Nachgezeichnetes Logikblatt „Garage“ aus dem Gira X1: Torimpuls und Außenhelligkeit laufen über Filter, Vergleicher und Und-Gatter in ein Treppenhauslicht, das Garagenlicht und Außenleuchte an der Haustür schaltet](./logikblatt-garage.svg)
+[![Nachgezeichnetes Logikblatt „Garage“ aus dem Gira X1: Torimpuls und Außenhelligkeit laufen über Filter, Vergleicher und Und-Gatter in ein Treppenhauslicht, das Garagenlicht und Außenleuchte an der Haustür schaltet](./logikblatt-garage.svg)](./logikblatt-garage.svg)
 
 Die neun Blätter:
 
