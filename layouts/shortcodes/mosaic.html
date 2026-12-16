@@ -1,0 +1,18 @@
+{{- /*
+  Four images, two portraits and two landscapes: on a wide screen the
+  portraits stand left and right, the landscapes on top of each other in the
+  middle, all ending on one line. On a phone the four become a row to swipe
+  through. Write them in this order:
+    {{< mosaic >}}
+    ![Alt text](./portrait-left.jpg)
+    ![Alt text](./landscape-top.jpg)
+    ![Alt text](./landscape-bottom.jpg)
+    ![Alt text](./portrait-right.jpg)
+    {{< /mosaic >}}
+  The images go through the same render hook as any other (WebP variants,
+  lightbox). The portraits are cropped a little to the height of the middle
+  column.
+*/ -}}
+<div class="image-mosaic">
+{{- .Inner | .Page.RenderString (dict "display" "inline") -}}
+</div>
