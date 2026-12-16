@@ -1,13 +1,12 @@
 ---
 title: "⚡️ | Busclear: Busmonitor und Diagnose für KNX"
-date: "2026-12-16T09:00:00+01:00"
+date: "2026-12-16T12:30:00+01:00"
 summary: "Aus einem kleinen Gruppenmonitor für das iPad ist in zwei Monaten Busclear geworden: ein Diagnosewerkzeug für den KNX-Bus mit ETS-Projekt, KNX Secure und Gesundheitscheck, als Add-on für Home Assistant, als Selbstbau-Box mit Raspberry Pi und als App für iPhone, iPad, Mac, Android und Linux, komplett lokal."
 description: "Busclear ist ein Busmonitor und Diagnosewerkzeug für KNX: als kostenloses Home-Assistant-Add-on, als Raspberry-Pi-Box zum Selbstbauen und als App für iPhone, iPad, Mac, Android und Linux. Es zeigt jedes Telegramm live, liest ETS-Projekte samt KNX Secure ein und prüft die Anlage. Entstanden mit Flutter und Claude Code."
-# Entwurf: wird nirgends gebaut oder angezeigt (lokal mit hugo server -D schon).
-# Vor dem Veröffentlichen: Sind die Apps im App Store und bei Google Play, die
-# Store-Links im Abschnitt "Wo es Busclear gibt" eintragen und die Beta-Sätze
-# anpassen, dann "draft" entfernen und das Datum setzen.
-draft: true
+# Erscheint am 16.12.2026 um 12:30: Hugo baut Seiten mit Datum in der Zukunft
+# nicht, ein geplanter Lauf des Deploy-Workflows um 12:30 schaltet ihn frei.
+# Sind die Apps im App Store und bei Google Play, im Abschnitt "Wo es Busclear
+# gibt" die Beta-Links durch die Store-Links ersetzen.
 cover: ./cover.jpg
 coverAI: true
 coverAlt: "KI-generierte Grafik: Eine Busleitung mit drei angeschlossenen Geräten, darunter ein rostrotes Rechtecksignal als Telegramm, rechts ein Smartphone mit einem Verlaufsdiagramm und kleinen Wertekarten, verbunden über eine gepunktete Linie"
