@@ -1331,6 +1331,36 @@ figure a[data-lightbox] {
   }
 }
 
+/* --- Device frames side by side (shortcode "devices") ---
+   App screens in Horizont's device frames (hz-device) next to each other,
+   bottom-aligned so a phone and a tablet stand on one line. The frames keep
+   their own width; when the row runs out of room they wrap. */
+
+.device-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.device-row .hz-device-block {
+  margin: 0 !important;
+  max-width: 100%;
+  min-width: 0;
+}
+
+/* The shortcode's grid column would size to the frame's full width and push
+   it past a phone's screen; a shrinkable column lets max-width: 100% work. */
+.hz-device-block {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.device-row > p:empty {
+  display: none;
+}
+
 /* --- Image beside the text (shortcode "image-left") ---
    Floated left, 240px wide, with the paragraphs that follow wrapping around
    it. From 1000px of window width it hangs 4rem into the left margin (the
