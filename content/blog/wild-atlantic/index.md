@@ -11,11 +11,8 @@ summary: "Hannes Becker zeigt in „Wild Atlantic“ die Färöer, eine Inselgru
 # coverAlt: "[Beschreibung des Coverfotos]"
 tags: ["Bücher", "Fotografie", "Reisen"]
 verlag: "Knesebeck Verlag"
-# Prüfen: Rezensionsexemplar vom Verlag oder selbst gekauft? Bei Kauf
-# "type: purchased" und die Zeile "by" löschen.
 disclosure:
-  type: provided
-  by: "vom Knesebeck Verlag"
+  type: purchased
 draft: true
 ---
 
@@ -47,4 +44,4 @@ In seinen Bildern und den kurzen Texten dazu erzählt er von Sturm, Stille und L
 
 ## Fazit
 
-**[Woher du das Buch hast (Rezensionsexemplar oder gekauft, Preis), ob es sich lohnt und für wen es ist: Färöer-Reisende, Landschaftsfotografen, Fans von Hannes Becker.]**
+**[Wo du das Buch gekauft hast und zu welchem Preis, ob es sich lohnt und für wen es ist: Färöer-Reisende, Landschaftsfotografen, Fans von Hannes Becker.]**
