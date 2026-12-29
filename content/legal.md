@@ -1,7 +1,7 @@
 ---
 title: Rechtliches
 date: 2020-04-05T16:31:43+0000
-lastmod: 2026-10-28T12:00:00+0000
+lastmod: 2026-12-29T12:00:00+0000
 description: Impressum und Datenschutzerklärung
 # Cover: a generated graphic (assets/covers/legal.jpg, source legal.svg) with the title on a bar.
 photo: "covers/legal.jpg"
@@ -22,7 +22,8 @@ Daniel Bocksteger
 {{< address >}}  
 Deutschland
 
-E-Mail: [hi@regetskcob.de](mailto:hi@regetskcob.de)
+E-Mail: [hi@regetskcob.de](mailto:hi@regetskcob.de)  
+Kontaktformular: [auf kalkar-it.de](https://kalkar-it.de/)
 
 Verantwortlich für den Inhalt nach § 18 Abs. 2 Medienstaatsvertrag (MStV): Daniel Bocksteger, Anschrift wie oben.
 
@@ -46,7 +47,7 @@ Die Sammlung und Speicherung persönlicher Daten ist soweit möglich eingeschrä
 
 ### Apps und Projekte
 
-Meine Apps und Spiele haben eigene Datenschutzerklärungen, die genau beschreiben, was dort verarbeitet wird: [KNX Monitor](https://knx-monitor.de/datenschutz/) und [Panzergefecht](https://panzergefecht.de/datenschutz/). Diese Erklärung hier gilt nur für www.regetskcob.de.
+Meine Apps und Spiele haben eigene Datenschutzerklärungen, die genau beschreiben, was dort verarbeitet wird: [Busclear](https://busclear.de/datenschutz/), [Panzergefecht](https://panzergefecht.de/datenschutz/), [Bahnbaron](https://bahnbaron.app/datenschutz/), [Tourenfuchs](https://tourenfuchs.de/datenschutz.html) und die [Apps von Kalkar IT Solutions](https://kalkar-it.de/datenschutz/). Diese Erklärung hier gilt nur für www.regetskcob.de.
 
 ### Deine Rechte
 
@@ -54,7 +55,7 @@ Dir stehen gegenüber dem Verantwortlichen die folgenden Rechte zu: Auskunft (Ar
 
 Außerdem steht dir ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde zu. Zuständig ist in der Regel die Behörde deines Wohnsitzes oder die des Verantwortlichen, für Nordrhein-Westfalen die [Landesbeauftragte für Datenschutz und Informationsfreiheit NRW][3].
 
-Stand: 28. Oktober 2026
+Stand: 29. Dezember 2026
 
 ## Haftungsausschluss
 
